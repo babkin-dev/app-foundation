@@ -1,3 +1,7 @@
+---
+area: personal
+purpose: Independent Swift packages for scheduling, updates, worker protocols and diagnostics.
+---
 # AppFoundation
 
 Each library is a SwiftPM product with its own tests. The scheduler, diagnostic reporter and updater started as separate packages. Coordinating changes across three repositories added review overhead, so the sources were consolidated without coupling their dependencies. WorkerKit checks eligibility and verifies packages before transport and staging. A controller cannot guarantee that a worker will still be idle when the package arrives.

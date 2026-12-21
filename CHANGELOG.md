@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The update preference migration test uses a generic example key.
+
 ## [0.1.0] - 2026-12-21
 
 ### Added

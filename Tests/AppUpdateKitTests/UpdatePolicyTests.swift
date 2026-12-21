@@ -63,7 +63,7 @@ final class UpdatePolicyTests: XCTestCase {
         UpdatePolicy.saveAutomatic(false, defaults: defaults)
         XCTAssertFalse(UpdatePolicy.automatic(legacy: true, defaults: defaults))
         XCTAssertEqual(defaults.object(forKey: "SUEnableAutomaticChecks") as? Bool, false)
-        UpdatePolicy.saveAutomatic(true, legacyKey: "pulse.automaticChecks", defaults: defaults)
-        XCTAssertTrue(defaults.bool(forKey: "pulse.automaticChecks"))
+        UpdatePolicy.saveAutomatic(true, legacyKey: "example.automaticChecks", defaults: defaults)
+        XCTAssertTrue(defaults.bool(forKey: "example.automaticChecks"))
     }
 }
