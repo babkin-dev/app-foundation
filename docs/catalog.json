@@ -1,0 +1,475 @@
+{
+  "package": "AppFoundation",
+  "repository": "https://github.com/babkin-dev/app-foundation.git",
+  "license": "MIT",
+  "platforms": [
+    {
+      "options": [],
+      "platformName": "macos",
+      "version": "14.0"
+    },
+    {
+      "options": [],
+      "platformName": "ios",
+      "version": "17.0"
+    }
+  ],
+  "products": [
+    "AppRuntime",
+    "AppUpdateKit",
+    "DiagnosticsKit",
+    "WorkerKit"
+  ],
+  "symbols": [
+    {
+      "module": "AppRuntime",
+      "kind": "class",
+      "name": "AppRuntime",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "enum",
+      "name": "AppRuntime.Event",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "func",
+      "name": "AppRuntime.poll",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "func",
+      "name": "AppRuntime.reconsider",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "func",
+      "name": "AppRuntime.waitForWindow",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "struct",
+      "name": "RuntimeConditions",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppRuntime",
+      "kind": "func",
+      "name": "RuntimeConditions.delay",
+      "source": "Sources/AppRuntime/AppRuntime.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "Checksum",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "Checksum.sha256",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "KeychainInteraction",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainInteraction.withDialogsAllowed",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainInteraction.withoutDialogs",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "struct",
+      "name": "KeychainTokenStore",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainTokenStore.exists",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainTokenStore.read",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainTokenStore.removeToken",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "KeychainTokenStore.setToken",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "class",
+      "name": "LoopbackFeed",
+      "source": "Sources/AppUpdateKit/LoopbackFeed.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "LoopbackFeed.serve",
+      "source": "Sources/AppUpdateKit/LoopbackFeed.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "LoopbackFeed.stop",
+      "source": "Sources/AppUpdateKit/LoopbackFeed.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "class",
+      "name": "MemoryTokenStore",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "MemoryTokenStore.exists",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "MemoryTokenStore.read",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "MemoryTokenStore.removeToken",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "MemoryTokenStore.setToken",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "PreviousCopy",
+      "source": "Sources/AppUpdateKit/PreviousCopy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "PreviousCopy.keep",
+      "source": "Sources/AppUpdateKit/PreviousCopy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "struct",
+      "name": "Release",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "struct",
+      "name": "Release.Asset",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "Release.asset",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "ReleaseError",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "struct",
+      "name": "ReleaseFeed",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.allowsDownload",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.download",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.fetch",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.headers",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.isReleaseAsset",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.latest",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.parse",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseFeed.repositoryURL",
+      "source": "Sources/AppUpdateKit/Releases.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "struct",
+      "name": "ReleaseVersion",
+      "source": "Sources/AppUpdateKit/ReleaseVersion.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "ReleaseVersion.hash",
+      "source": "Sources/AppUpdateKit/ReleaseVersion.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "TokenRead",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "protocol",
+      "name": "TokenStore",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "TokenStore.token",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "class",
+      "name": "UpdateCheckGate",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdateCheckGate.admit",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdateCheckGate.request",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "UpdatePolicy",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "UpdatePolicy.Event",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.allowsCheck",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.automatic",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.due",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.prepare",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.saveAutomatic",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.useAppScheduler",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdatePolicy.waitUntilIdle",
+      "source": "Sources/AppUpdateKit/UpdatePolicy.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "enum",
+      "name": "UpdateTokenText",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "AppUpdateKit",
+      "kind": "func",
+      "name": "UpdateTokenText.cleaned",
+      "source": "Sources/AppUpdateKit/TokenStore.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "class",
+      "name": "Diagnostics",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "enum",
+      "name": "Diagnostics.Event",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "func",
+      "name": "Diagnostics.copyReport",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "func",
+      "name": "Diagnostics.observe",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "func",
+      "name": "Diagnostics.record",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "DiagnosticsKit",
+      "kind": "func",
+      "name": "Diagnostics.report",
+      "source": "Sources/DiagnosticsKit/Diagnostics.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "enum",
+      "name": "InstallDecision",
+      "source": "Sources/WorkerKit/Worker.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "struct",
+      "name": "WorkerPackage",
+      "source": "Sources/WorkerKit/Delivery.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "enum",
+      "name": "WorkerPackage.Failure",
+      "source": "Sources/WorkerKit/Delivery.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "struct",
+      "name": "WorkerPackage.Manifest",
+      "source": "Sources/WorkerKit/Delivery.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "func",
+      "name": "WorkerPackage.send",
+      "source": "Sources/WorkerKit/Delivery.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "func",
+      "name": "WorkerPackage.stage",
+      "source": "Sources/WorkerKit/Delivery.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "struct",
+      "name": "WorkerReport",
+      "source": "Sources/WorkerKit/Worker.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "enum",
+      "name": "WorkerReport.Activity",
+      "source": "Sources/WorkerKit/Worker.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "struct",
+      "name": "WorkerTarget",
+      "source": "Sources/WorkerKit/Worker.swift"
+    },
+    {
+      "module": "WorkerKit",
+      "kind": "func",
+      "name": "WorkerTarget.decision",
+      "source": "Sources/WorkerKit/Worker.swift"
+    }
+  ]
+}
