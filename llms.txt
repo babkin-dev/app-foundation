@@ -1,0 +1,13 @@
+# AppFoundation
+
+> A Swift package for macOS and iOS apps that poll for data, check for releases, report local diagnostics or manage background workers. Import just the modules you use.
+
+Swift 6. macOS 14+, iOS 17+. MIT. SwiftPM URL https://github.com/babkin-dev/app-foundation.git
+Start with `import AppRuntime`. Check platform guards in source. Each catalog entry has a module, type name, declaration kind and repository-relative source path.
+
+## Reference
+- [Start here](https://raw.githubusercontent.com/babkin-dev/app-foundation/main/README.md)
+- [Machine-readable Swift API](https://raw.githubusercontent.com/babkin-dev/app-foundation/main/docs/catalog.json)
+- [Architecture](https://raw.githubusercontent.com/babkin-dev/app-foundation/main/docs/project.md)
+- [Examples and checks](https://raw.githubusercontent.com/babkin-dev/app-foundation/main/CONTRIBUTING.md)
+- [License](https://raw.githubusercontent.com/babkin-dev/app-foundation/main/LICENSE)
